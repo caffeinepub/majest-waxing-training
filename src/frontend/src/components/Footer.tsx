@@ -4,6 +4,12 @@ export function Footer() {
 
   const links = ["Home", "Courses", "Certification", "About"];
 
+  const badges = [
+    "Certified Medical Esthetician",
+    "Certified Training Provider",
+    "🍁 Canadian Company",
+  ];
+
   return (
     <footer
       className="py-12"
@@ -87,36 +93,19 @@ export function Footer() {
               Accreditation
             </h3>
             <div className="flex flex-col gap-2">
-              <span
-                className="inline-block text-xs font-semibold px-3 py-1 rounded-full"
-                style={{
-                  backgroundColor: "oklch(var(--gold) / 0.12)",
-                  color: "oklch(var(--gold))",
-                  border: "1px solid oklch(var(--gold) / 0.25)",
-                }}
-              >
-                Certified Training Provider
-              </span>
-              <span
-                className="inline-block text-xs font-semibold px-3 py-1 rounded-full"
-                style={{
-                  backgroundColor: "oklch(var(--gold) / 0.12)",
-                  color: "oklch(var(--gold))",
-                  border: "1px solid oklch(var(--gold) / 0.25)",
-                }}
-              >
-                Professional Esthetics Board
-              </span>
-              <span
-                className="inline-block text-xs font-semibold px-3 py-1 rounded-full mt-1"
-                style={{
-                  backgroundColor: "oklch(var(--gold) / 0.12)",
-                  color: "oklch(var(--gold))",
-                  border: "1px solid oklch(var(--gold) / 0.25)",
-                }}
-              >
-                🍁 Canadian Academy
-              </span>
+              {badges.map((badge) => (
+                <span
+                  key={badge}
+                  className="inline-block text-xs font-semibold px-3 py-1 rounded-full"
+                  style={{
+                    backgroundColor: "oklch(var(--gold) / 0.12)",
+                    color: "oklch(var(--gold))",
+                    border: "1px solid oklch(var(--gold) / 0.25)",
+                  }}
+                >
+                  {badge}
+                </span>
+              ))}
             </div>
           </div>
         </div>
